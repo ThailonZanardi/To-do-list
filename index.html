@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do-List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>To-do-List</h1>
+    </header>
+
+    <div class="input-container">
+        <input id="taskInput" type="text" placeholder="Nova tarefa...">
+        <button onclick="addTask()">Criar</button>
+    </div>
+
+    <div class="board">
+        <!-- 1 coluna -->
+         <div class="column" id="nao-iniciado">
+            <h2>Não Iniciado</h2>
+    </div>
+
+    <!-- Coluna 2 -->
+    <div class="column" id="em-andamento">
+      <h2>Em Andamento</h2>
+    </div>
+
+    <!-- Coluna 3 -->
+    <div class="column" id="concluido">
+      <h2>Concluído</h2>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

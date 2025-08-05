@@ -1,0 +1,84 @@
+body{
+    font-family: sans-serif;
+    text-align: center;
+    background-color: aqua;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    font-size: 2.5;
+    margin-top: 20px;
+}
+.input-container{
+    margin: 20px;
+}
+
+/* capo de texto */
+input{
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    
+}
+
+button{
+    padding: 10px 15px;
+    background-color: #4CAF50; /* Verde */
+    color: white;
+    border: none;
+    margin-left: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* colunas */
+.board{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px
+}
+
+/* Cada coluna */
+.column {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  width: 250px;
+  min-height: 300px;
+}
+
+/* Título de cada coluna */
+.column h2 {
+  margin-bottom: 10px;
+}
+
+/* Cada tarefa individual */
+.task {
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px 0;
+  position: relative; /* necessário para posicionar o botão de deletar */
+}
+
+/* Botão Mover dentro da tarefa */
+.task button {
+  margin-top: 5px;
+  background-color: #3498db; 
+}
+
+/* lixeira */
+.delete-button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background-color: transparent;
+  border: none;
+  color: #333;
+  cursor: pointer;
+  font-size: 16px;
+}
